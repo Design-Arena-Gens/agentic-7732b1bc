@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background-color: #050505;
+}
+
+body {
+  @apply bg-black text-gray-100 font-mono min-h-screen;
+}
+
+a {
+  @apply text-sky-400 hover:text-sky-300;
+}
